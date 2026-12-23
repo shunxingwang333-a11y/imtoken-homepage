@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Vercel / 部署临时目录
+.vercel
+.next
+
+# 依赖
+node_modules
